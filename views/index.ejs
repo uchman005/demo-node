@@ -1,0 +1,10 @@
+<%- include("./partials/header") %>
+    <h1>Hello <%= name %> and your age is <%= age %>
+    </h1>
+    <% if(age> 18){ %>
+        <p>Hello Adult</p>
+        <% } else { %>
+            <p>Hello child</p>
+            <% } %>
+            <a href="/about">About page</a>
+ <%- include("./partials/footer") %>
